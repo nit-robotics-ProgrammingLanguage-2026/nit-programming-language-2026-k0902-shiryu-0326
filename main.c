@@ -18,5 +18,5 @@ int main(void) {
     double avg = (double)sum / NUM;
     printf("%.2f\n", avg);
  
-    return 0;
+    return 0;   
 }
