@@ -12,7 +12,7 @@ int main(void) {
         } else {
             scanf("%d", &data[i]);
         }
-        sum += data[i];
+        sum += data[i];  
     }
  
     double avg = (double)sum / NUM;
